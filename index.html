@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#241d18">
+  <title>Coffea — Coffee & Desserts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="Coffea home">coffea<span>.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#home">HOME</a>
+        <a href="#story">STORY</a>
+        <a href="#coffee">MENU</a>
+        <a href="#reviews">BLOG</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+      <a class="cart" href="#coffee" aria-label="Shopping bag"><span>♧</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">WELCOME</p>
+          <h1>We serve the<br>richest coffee in<br>the city!</h1>
+          <p class="hero-description">Discover the rich aroma and unforgettable taste of freshly brewed coffee.</p>
+          <a class="pill-button light-button" href="#coffee">VIEW MENU <span>↗</span></a>
+        </div>
+        <div class="hero-photo" role="img" aria-label="A freshly made latte with delicate latte art"></div>
+      </div>
+      <div class="hero-beans" aria-hidden="true"></div>
+    </section>
+
+    <section class="features" id="story" aria-label="Coffee categories">
+      <div class="container features-inner">
+        <a class="feature" href="#coffee">
+          <svg class="feature-icon" viewBox="0 0 96 96" role="img" aria-label="Hot Coffee" xmlns="http://www.w3.org/2000/svg">
+            <g fill="currentColor">
+              <rect x="27" y="7" width="6" height="20" rx="2"/><rect x="43" y="7" width="6" height="20" rx="2"/><rect x="59" y="7" width="6" height="20" rx="2"/>
+              <path d="M13 31h58v34c0 12-9 20-23 20H34c-13 0-21-8-21-20V31Z"/>
+              <path d="M70 39h7c12 0 17 7 17 17S89 75 77 75h-9v-9h9c6 0 9-3 9-10s-3-9-9-9h-7v-8Z"/>
+              <path d="M19 84h54l-5 7H25l-6-7Z"/>
+            </g>
+          </svg>
+          <span>Hot Coffee</span>
+        </a>
+        <a class="feature" href="#coffee">
+          <svg class="feature-icon" viewBox="0 0 96 96" role="img" aria-label="Cold Coffee" xmlns="http://www.w3.org/2000/svg">
+            <g fill="currentColor">
+              <path d="M29 12h38v5H29z"/><path d="M24 18h48l7 8H17l7-8Z"/>
+              <path d="M19 28h58v8H19z"/><path d="M22 38h52l-7 48H29l-7-48Z"/>
+              <path d="M24 49h48l-2 17H26l-2-17Z" fill="#e9dfd1"/>
+              <path d="M27 68h42l-2 15H29l-2-15Z"/>
+            </g>
+          </svg>
+          <span>Cold Coffee</span>
+        </a>
+        <a class="feature" href="#coffee">
+          <svg class="feature-icon" viewBox="0 0 96 96" role="img" aria-label="Cup Coffee" xmlns="http://www.w3.org/2000/svg">
+            <g fill="currentColor">
+              <path d="M23 15h50l5 10H18l5-10Z"/><rect x="15" y="27" width="66" height="13" rx="3"/>
+              <path d="M20 44h56l-7 43H27l-7-43Z"/>
+            </g>
+          </svg>
+          <span>Cup Coffee</span>
+        </a>
+        <a class="feature" href="#desserts">
+          <svg class="feature-icon dessert-icon" viewBox="0 0 96 96" role="img" aria-label="Dessert" xmlns="http://www.w3.org/2000/svg">
+            <g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M48 8v10"/>
+              <path d="M22 20h52a7 7 0 0 1 7 7v47a7 7 0 0 1-7 7H22a7 7 0 0 1-7-7V27a7 7 0 0 1 7-7Z"/>
+              <path d="M19 49c8-9 13 9 22 0s14 9 23 0 13 8 18 0"/>
+            </g>
+          </svg>
+          <span>Dessert</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="products-section" id="coffee">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow dark-eyebrow">MADE JUST FOR YOU</p><h2>OUR SPECIAL COFFEE</h2></div>
+        <div class="product-row">
+          <button class="slider-arrow" type="button" aria-label="Previous coffees">‹</button>
+          <div class="product-grid">
+            <article class="product-card"><img src="img/coffee-1.png" alt="Latte in a ceramic cup"><div class="product-info"><div class="product-title-line"><h3>Lungo coffee</h3><span class="rating">★ 4.8</span></div><p>Rich espresso with a smooth finish</p><div class="product-bottom"><strong>$25.00</strong><button type="button">ORDER NOW</button></div></div></article>
+            <article class="product-card"><img src="img/coffee-2.png" alt="Fresh coffee with green leaves"><div class="product-info"><div class="product-title-line"><h3>Lungo coffee</h3><span class="rating">★ 4.9</span></div><p>Balanced coffee, bright and aromatic</p><div class="product-bottom"><strong>$25.00</strong><button type="button">ORDER NOW</button></div></div></article>
+            <article class="product-card"><img src="img/coffee-3.png" alt="Dark coffee in a glass"><div class="product-info"><div class="product-title-line"><h3>Lungo coffee</h3><span class="rating">★ 4.8</span></div><p>Deep roasted notes, silky crema</p><div class="product-bottom"><strong>$25.00</strong><button type="button">ORDER NOW</button></div></div></article>
+            <article class="product-card"><img src="img/coffee-4.png" alt="Golden cappuccino with latte art"><div class="product-info"><div class="product-title-line"><h3>Lungo coffee</h3><span class="rating">★ 5.0</span></div><p>A creamy cup for a slower morning</p><div class="product-bottom"><strong>$25.00</strong><button type="button">ORDER NOW</button></div></div></article>
+          </div>
+          <button class="slider-arrow" type="button" aria-label="Next coffees">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section dessert-section" id="desserts">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow dark-eyebrow">A LITTLE SOMETHING SWEET</p><h2>OUR SPECIAL DESSERT</h2></div>
+        <div class="product-row">
+          <button class="slider-arrow" type="button" aria-label="Previous desserts">‹</button>
+          <div class="product-grid">
+            <article class="product-card"><img src="img/dessert-1.png" alt="Chocolate layer cake"><div class="product-info"><div class="product-title-line"><h3>Chocolate cake</h3><span class="rating">★ 4.9</span></div><p>Soft chocolate cake with rich cream</p><div class="product-bottom"><strong>$18.00</strong><button type="button">ORDER NOW</button></div></div></article>
+            <article class="product-card"><img src="img/dessert-2.png" alt="Dessert with berries and cream"><div class="product-info"><div class="product-title-line"><h3>Berry dessert</h3><span class="rating">★ 4.8</span></div><p>Fresh berries with delicate cream</p><div class="product-bottom"><strong>$16.00</strong><button type="button">ORDER NOW</button></div></div></article>
+            <article class="product-card"><img src="img/dessert-3.png" alt="Freshly baked sweet treat"><div class="product-info"><div class="product-title-line"><h3>Sweet delight</h3><span class="rating">★ 4.9</span></div><p>A small treat made for your coffee</p><div class="product-bottom"><strong>$14.00</strong><button type="button">ORDER NOW</button></div></div></article>
+            <article class="product-card"><img src="img/dessert-4.png" alt="Fresh fruit tart"><div class="product-info"><div class="product-title-line"><h3>Fruit tart</h3><span class="rating">★ 5.0</span></div><p>Buttery pastry topped with fruit</p><div class="product-bottom"><strong>$17.00</strong><button type="button">ORDER NOW</button></div></div></article>
+          </div>
+          <button class="slider-arrow" type="button" aria-label="Next desserts">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="beans-banner">
+      <div class="banner-beans left" aria-hidden="true"></div><div class="container banner-inner"><p class="eyebrow dark-eyebrow">THE SECRET IS IN THE BEANS</p><h2>Check Out Our Best<br>Coffee Beans</h2><a class="pill-button dark-button" href="#coffee">SHOW PRODUCTS <span>↗</span></a></div><div class="banner-beans right" aria-hidden="true"></div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+      <div class="container"><div class="section-heading"><p class="eyebrow dark-eyebrow">COME AND JOIN</p><h2>OUR HAPPY CUSTOMERS</h2></div>
+        <div class="reviews-grid">
+          <article class="review-card"><div class="review-top"><span class="avatar avatar-one">AM</span><div><h3>Anna M.</h3><span class="stars">★★★★★</span></div><span class="quote-mark">”</span></div><p>“Best coffee I've ever had. The atmosphere is amazing and the staff is so friendly.”</p></article>
+          <article class="review-card"><div class="review-top"><span class="avatar avatar-two">JD</span><div><h3>James D.</h3><span class="stars">★★★★★</span></div><span class="quote-mark">”</span></div><p>“Their espresso is rich and bold. I stop by every morning and it never disappoints.”</p></article>
+          <article class="review-card"><div class="review-top"><span class="avatar avatar-three">SL</span><div><h3>Sophia L.</h3><span class="stars">★★★★★</span></div><span class="quote-mark">”</span></div><p>“A lovely place to slow down with a cappuccino and something sweet. Highly recommend!”</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="newsletter-beans left" aria-hidden="true"></div><div class="container newsletter-inner"><p class="eyebrow">A LITTLE GOOD NEWS</p><h2>Join in and get 15% off!</h2><p>Subscribe to our newsletter and enjoy a little treat on your first order.</p><form class="newsletter-form"><label class="visually-hidden" for="email">Your email address</label><input id="email" type="email" placeholder="Enter your email address" required><button type="submit">SUBSCRIBE <span>→</span></button></form></div><div class="newsletter-beans right" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact"><div class="container footer-inner"><div class="footer-brand"><a class="logo" href="#home">coffea<span>.</span></a><p>We serve the best coffee in town.<br>Visit us and enjoy every sip.</p></div><div class="footer-column"><h3>COFFEE</h3><a href="#coffee">Our menu</a><a href="#desserts">Special desserts</a><a href="#story">Our story</a></div><div class="footer-column"><h3>PRIVACY</h3><a href="#contact">Terms of use</a><a href="#contact">Privacy policy</a><a href="#contact">Cookie policy</a></div><div class="footer-column"><h3>CONTACT</h3><a href="mailto:hello@coffea.com">hello@coffea.com</a><a href="tel:+15551234567">+1 (555) 123-4567</a><div class="socials"><a href="#contact" aria-label="Instagram">◎</a><a href="#contact" aria-label="Facebook">f</a><a href="#contact" aria-label="Pinterest">p</a></div></div></div><div class="container footer-bottom"><span>© 2026 COFFEA. ALL RIGHTS RESERVED.</span><span>MADE WITH ♥ FOR COFFEE LOVERS</span></div></footer>
+</body>
+</html>
